@@ -1,0 +1,35 @@
+{
+    "name": "Классмейт — твой школьный помощник",
+    "short_name": "Классмейт",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0B192C",
+    "theme_color": "#0284C7",
+    "description": "Интерактивные конспекты, формулы, правила и пошаговые примеры решения задач по школьной программе.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
