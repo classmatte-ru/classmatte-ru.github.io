@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="robots" content="index, follow">
+
+  <title>Классмейт (КлассМейт) — школьный помощник и справочник 7–9 классов</title>
+  <meta name="description" content="Классмейт (КлассМейт / ClassMate) — интерактивный справочник школьника для 7, 8 и 9 классов: формулы, чертежи, правила, определения, таблицы трассировки и разборы задач для подготовки к ОГЭ и контрольным.">
+  <meta name="keywords" content="Классмейт, КлассМейт, ClassMate, ClassMatte, школьный помощник, справочник школьника, 7 класс, 8 класс, 9 класс, ОГЭ, формулы, алгебра, геометрия, физика, химия, информатика, русский язык, биология, география, история">
+  <meta name="theme-color" content="#0284C7">
+  <link rel="canonical" href="https://classmatte-ru.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Классмейт">
+  <meta property="og:url" content="https://classmatte-ru.github.io/">
+  <meta property="og:title" content="Классмейт — твой школьный помощник">
+  <meta property="og:description" content="Интерактивные конспекты, формулы, чертежи, правила и пошаговые разборы задач по школьной программе 7–9 классов.">
+  <meta property="og:image" content="og_banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Классмейт — твой школьный помощник">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Классмейт — твой школьный помощник">
+  <meta name="twitter:description" content="Интерактивные конспекты, формулы, правила и пошаговые разборы задач для 7–9 классов.">
+  <meta name="twitter:image" content="og_banner.png">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Классмейт">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="manifest" href="manifest.json">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Классмейт",
+    "alternateName": ["КлассМейт", "ClassMate", "ClassMatte"],
+    "url": "https://classmatte-ru.github.io/",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web, Android, Windows",
+    "inLanguage": "ru",
+    "description": "Интерактивный школьный справочник для 7–9 классов: формулы, чертежи, правила, определения и пошаговые разборы задач с оформлением Дано/Найти/Решение."
+  }
+  </script>
+</head>
+<body>
+  <main style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+    <h1>Классмейт (КлассМейт) — школьный помощник и справочник 7–9 классов</h1>
+    <p>Классмейт — бесплатный интерактивный справочник по школьной программе 7, 8 и 9 классов: алгебра, геометрия с чертежами, физика и химия с оформлением Дано/Найти/Решение, информатика (Python, Pascal, ОГЭ, таблицы трассировки), русский язык, литература, биология, география, история, английский язык, вероятность и статистика.</p>
+  </main>
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function (registrations) {
+        if (registrations.length > 0) {
+          Promise.all(registrations.map(function (r) { return r.unregister(); })).then(function () {
+            if ('caches' in window) {
+              caches.keys().then(function (keys) {
+                return Promise.all(keys.map(function (k) { return caches.delete(k); }));
+              }).finally(function () {
+                window.location.reload();
+              });
+            } else {
+              window.location.reload();
+            }
+          });
+        }
+      });
+    }
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
